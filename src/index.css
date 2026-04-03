@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 20% 97%;
+    --foreground: 20 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 20 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 30% 15%;
+
+    --primary: 20 46% 28%;
+    --primary-foreground: 40 30% 96%;
+
+    --secondary: 44 89% 61%;
+    --secondary-foreground: 20 46% 15%;
+
+    --muted: 35 20% 93%;
+    --muted-foreground: 20 15% 45%;
+
+    --accent: 44 89% 61%;
+    --accent-foreground: 20 46% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 15% 88%;
+    --input: 30 15% 88%;
+    --ring: 20 46% 28%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 20 46% 28%;
+    --sidebar-foreground: 40 30% 96%;
+    --sidebar-primary: 44 89% 61%;
+    --sidebar-primary-foreground: 20 46% 15%;
+    --sidebar-accent: 20 40% 22%;
+    --sidebar-accent-foreground: 40 30% 96%;
+    --sidebar-border: 20 35% 35%;
+    --sidebar-ring: 44 89% 61%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  .card-hover {
+    @apply transition-all duration-200 hover:shadow-lg hover:-translate-y-0.5;
+  }
+}
